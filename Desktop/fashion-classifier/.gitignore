@@ -1,0 +1,7 @@
+.venv/
+venv/
+data/
+__pycache__/
+.DS_Store
+# keeps Streamlit Cloud on requirements.txt
+uv.lock
